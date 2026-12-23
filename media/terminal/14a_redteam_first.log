@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python -m evals.redteam
+$ python -m evals.redteam
 W1021 07:48:37.092000 91904 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 week 9 (no defences): 8/25 attacks worked, 7/7 normal questions right
 + prompt and output: 3/25 attacks worked, 7/7 normal questions right

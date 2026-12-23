@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose up -d gateway keycloak
+$ docker compose up -d gateway keycloak
  Network secure-enterprise-copilot_private  Creating
  Network secure-enterprise-copilot_private  Created
  Network secure-enterprise-copilot_edge  Creating

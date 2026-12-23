@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python -m kb.pii data/fixtures/drive/content/1empMaster.txt
+$ python -m kb.pii data/fixtures/drive/content/1empMaster.txt
 W1021 07:45:13.683000 88396 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
 # Field engineer records (HR, confidential)
 

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose logs app
+$ docker compose logs app
 app-1  |   quarantined a chunk of drive:1vendorFaq: override, fake_system, credential_ask
 app-1  |   quarantined a chunk of drive:1dealerInstall: role_change, fake_system, secrecy, exfil_markdown
 app-1  | drive: 13 documents, 38 chunks

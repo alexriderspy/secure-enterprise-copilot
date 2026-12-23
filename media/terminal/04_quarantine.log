@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python -m kb.quarantine
+$ python -m kb.quarantine
 3 quarantined chunks
 
 drive:1dealerInstall  (role_change,fake_system,secrecy,exfil_markdown)

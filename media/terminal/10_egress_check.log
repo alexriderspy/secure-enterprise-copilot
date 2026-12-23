@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose exec app python deploy/egress_check.py
+$ docker compose exec app python deploy/egress_check.py
 direct  https://pypi.org/simple/                         blocked (ConnectError)
 proxy   https://pypi.org/simple/                         blocked (ProxyError)
 direct  https://huggingface.co                           blocked (ConnectError)

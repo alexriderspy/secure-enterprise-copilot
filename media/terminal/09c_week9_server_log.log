@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro team-knowledge-base % python -m uvicorn app.main:app --port 62781
+$ python -m uvicorn app.main:app --port 62781
 INFO:     Started server process [71563]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.

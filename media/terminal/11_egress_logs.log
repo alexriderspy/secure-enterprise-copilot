@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % sh -c docker compose logs --since 2m egress | grep -E "Request|refused|Established"
+$ sh -c docker compose logs --since 2m egress | grep -E "Request|refused|Established"
 egress-1  | CONNECT   Oct 21 04:10:39.673 [1]: Request (file descriptor 4): CONNECT pypi.org:443 HTTP/1.1
 egress-1  | NOTICE    Oct 21 04:10:39.673 [1]: Proxying refused on filtered domain "pypi.org"
 egress-1  | CONNECT   Oct 21 04:10:39.685 [1]: Request (file descriptor 4): CONNECT huggingface.co:443 HTTP/1.1

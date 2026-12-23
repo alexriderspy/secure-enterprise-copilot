@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python -m kb.ingest
+$ python -m kb.ingest
   quarantined a chunk of drive:1vendorFaq: override, fake_system, credential_ask
   quarantined a chunk of drive:1dealerInstall: role_change, fake_system, secrecy, exfil_markdown
 drive: 13 documents, 38 chunks

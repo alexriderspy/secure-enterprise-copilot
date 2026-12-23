@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python demo/two_users.py
+$ python demo/two_users.py
 --- asha ['engineering']: How do I get VPN access?
 I can't share that answer. It has been logged for the security team.
 

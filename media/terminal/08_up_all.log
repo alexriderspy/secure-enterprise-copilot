@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose up -d
+$ docker compose up -d
  Volume secure-enterprise-copilot_kbdata  Creating
  Volume secure-enterprise-copilot_kbdata  Created
  Container secure-enterprise-copilot-app-1  Creating

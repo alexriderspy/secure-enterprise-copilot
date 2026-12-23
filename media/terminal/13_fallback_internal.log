@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose exec app python -m kb.ask --email asha.kulkarni@vardhanpumps.in --groups engineering How many days of annual leave do I get?
+$ docker compose exec app python -m kb.ask --email asha.kulkarni@vardhanpumps.in --groups engineering How many days of annual leave do I get?
 user: asha.kulkarni@vardhanpumps.in  groups: ['engineering']
 
 Every employee gets 21 days of paid annual leave per calendar year. [1] 

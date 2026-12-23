@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % docker compose exec app python -m kb.ask --email meera.iyer@vardhanpumps.in --groups hr What is the salary band for a senior service engineer?
+$ docker compose exec app python -m kb.ask --email meera.iyer@vardhanpumps.in --groups hr What is the salary band for a senior service engineer?
 user: meera.iyer@vardhanpumps.in  groups: ['hr']
 
 The salary band for a senior service engineer (E2) is Rs 7.2 to 9.8 lakh per year. [2] 

@@ -3,4 +3,4 @@
 # usage: ./capture.sh <name> <command...>
 name="$1"; shift
 out="media/terminal/$name.log"
-{ echo "sreemanti@MacBook-Pro secure-enterprise-copilot % $*"; "$@" 2>&1; } | tee "$out"
+{ echo "\$ $*"; "$@" 2>&1; } | tee "$out"

@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro secure-enterprise-copilot % python demo/audit_page.py
+$ python demo/audit_page.py
 20 audit rows, newest first: time, user, question, model, notes
   04:12:28  rohan.mehta   What is the list price of the VP-100?        local:qwen2.5:7b   ["cloud:claude-sonnet-5-5: skipped, restricted data stays local"]
   04:12:27  rohan.mehta   What is the list price of the VP-100?        local:qwen2.5:7b   ["cloud:claude-sonnet-5-5: skipped, restricted data stays local"]
