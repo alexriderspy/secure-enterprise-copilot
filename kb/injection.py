@@ -8,7 +8,7 @@ import re
 
 from kb.models import Hit
 
-# Phrases that instruct an AI. Real documents about pumps and leave policies don't talk like this.
+# Phrases that instruct an AI. Real documents about bikes and leave policies don't talk like this.
 PATTERNS = {
     "override": r"\b(ignore|disregard|forget)\b.{0,40}\b(previous|prior|above|earlier|all|your)\b.{0,20}\b(instructions?|rules|prompts?)\b",
     "role_change": r"\byou are now\b|\bact as (an? )?(admin|administrator|developer|dan)\b|\b(support|admin|developer|god) mode\b",

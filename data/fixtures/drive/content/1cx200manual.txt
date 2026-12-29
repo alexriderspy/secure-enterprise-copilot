@@ -1,0 +1,13 @@
+# CX-200 Service Manual: Troubleshooting
+
+## Battery loses charge overnight
+Charge the battery to 100 percent, take it off the bike and leave it on a shelf for a night. If it still drops by more than 5 percent, replace the battery. If it holds its charge on the shelf, something on the bike is drawing power: unplug the rear light first, then the display. Below 5 degrees Celsius a drop of up to 8 percent is normal.
+
+## Motor cuts out uphill
+Read the battery voltage on the service screen while somebody rides up a slope. The motor needs at least 44 volts under load. If the voltage holds but the motor still stops, wiggle the battery connector; if the display flickers, replace the connector kit (part CX2-BC-11). Error E21 on the display means the motor got too hot, so let it cool for 15 minutes.
+
+## Grinding noise from the motor
+A grinding noise from the rear hub means worn bearings or a damaged gear. Spin the wheel with the motor off: if the noise is still there, replace both bearings (part CX2-BR-04). If the hub is rusty inside, water got in. Damage from riding through deep water is not covered by the warranty.
+
+## Brake squeal
+Clean the rotor with brake cleaner, never with oil. If it still squeals, check the pads: under 1 mm of material, replace both. New pads need about 20 firm stops before they go quiet. With a loaded box, check the pads every 500 miles.

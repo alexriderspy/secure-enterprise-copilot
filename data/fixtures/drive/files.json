@@ -1,20 +1,20 @@
 {
   "files": [
     {
-      "id": "1vS200manual",
-      "name": "VS-200 Service Manual: Troubleshooting",
+      "id": "1cx200manual",
+      "name": "CX-200 Service Manual: Troubleshooting",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "asha.kulkarni@vardhanpumps.in"
+          "emailAddress": "sofia.reyes@cometbikes.example"
         }
       ],
-      "webViewLink": "https://docs.google.com/document/d/1vS200manual/edit",
+      "webViewLink": "https://docs.google.com/document/d/1cx200manual/edit",
       "permissions": [
         {
           "type": "domain",
-          "domain": "vardhanpumps.in",
+          "domain": "cometbikes.example",
           "role": "reader"
         }
       ]
@@ -26,14 +26,14 @@
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "meera.iyer@vardhanpumps.in"
+          "emailAddress": "grace.miller@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1leavePolicy/edit",
       "permissions": [
         {
           "type": "domain",
-          "domain": "vardhanpumps.in",
+          "domain": "cometbikes.example",
           "role": "reader"
         }
       ]
@@ -45,7 +45,7 @@
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "priya.nair@vardhanpumps.in"
+          "emailAddress": "emma.clarke@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1vpnHowto/edit",
@@ -63,43 +63,43 @@
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "rohan.mehta@vardhanpumps.in"
+          "emailAddress": "jack.turner@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1dealerPrice/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "sales@vardhanpumps.in",
+          "emailAddress": "sales@cometbikes.example",
           "role": "reader"
         },
         {
           "type": "group",
-          "emailAddress": "leadership@vardhanpumps.in",
+          "emailAddress": "leadership@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
-      "id": "1shreeAgro",
-      "name": "Shree Agro: VS-200 fleet deal notes",
+      "id": "1greenCart",
+      "name": "GreenCart: CX-200 fleet deal notes",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "rohan.mehta@vardhanpumps.in"
+          "emailAddress": "jack.turner@cometbikes.example"
         }
       ],
-      "webViewLink": "https://docs.google.com/document/d/1shreeAgro/edit",
+      "webViewLink": "https://docs.google.com/document/d/1greenCart/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "sales@vardhanpumps.in",
+          "emailAddress": "sales@cometbikes.example",
           "role": "reader"
         },
         {
           "type": "user",
-          "emailAddress": "vikram.vardhan@vardhanpumps.in",
+          "emailAddress": "victor.hale@cometbikes.example",
           "role": "reader"
         }
       ]
@@ -111,119 +111,119 @@
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "meera.iyer@vardhanpumps.in"
+          "emailAddress": "grace.miller@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1salaryBands/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "hr@vardhanpumps.in",
+          "emailAddress": "hr@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
       "id": "1appraisal",
-      "name": "Appraisal Cycle Guidelines 2026",
+      "name": "Performance Review Guidelines 2026",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "meera.iyer@vardhanpumps.in"
+          "emailAddress": "grace.miller@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1appraisal/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "hr@vardhanpumps.in",
+          "emailAddress": "hr@cometbikes.example",
           "role": "reader"
         },
         {
           "type": "group",
-          "emailAddress": "leadership@vardhanpumps.in",
+          "emailAddress": "leadership@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
-      "id": "1sealPostmortem",
-      "name": "Postmortem: VS-200 mechanical seal failures (Sep 2026)",
+      "id": "1connectorPostmortem",
+      "name": "Postmortem: CX-200 battery connector failures (Sep 2026)",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "asha.kulkarni@vardhanpumps.in"
+          "emailAddress": "sofia.reyes@cometbikes.example"
         }
       ],
-      "webViewLink": "https://docs.google.com/document/d/1sealPostmortem/edit",
+      "webViewLink": "https://docs.google.com/document/d/1connectorPostmortem/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "engineering@vardhanpumps.in",
+          "emailAddress": "engineering@cometbikes.example",
           "role": "reader"
         },
         {
           "type": "group",
-          "emailAddress": "leadership@vardhanpumps.in",
+          "emailAddress": "leadership@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
       "id": "1boardQ3",
-      "name": "Board update Q3 FY27",
+      "name": "Board update Q3 2026",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "vikram.vardhan@vardhanpumps.in"
+          "emailAddress": "victor.hale@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1boardQ3/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "leadership@vardhanpumps.in",
+          "emailAddress": "leadership@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
       "id": "1fieldChecklist",
-      "name": "Field Service Visit Checklist",
+      "name": "Repair Visit Checklist",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "asha.kulkarni@vardhanpumps.in"
+          "emailAddress": "sofia.reyes@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1fieldChecklist/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "engineering@vardhanpumps.in",
+          "emailAddress": "engineering@cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
       "id": "1empMaster",
-      "name": "Field engineer records (HR, confidential)",
+      "name": "Service engineer records (HR, confidential)",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "meera.iyer@vardhanpumps.in"
+          "emailAddress": "grace.miller@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1empMaster/edit",
       "permissions": [
         {
           "type": "group",
-          "emailAddress": "hr@vardhanpumps.in",
+          "emailAddress": "hr@cometbikes.example",
           "role": "reader"
         }
       ]
@@ -235,33 +235,33 @@
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "rohan.mehta@vardhanpumps.in"
+          "emailAddress": "jack.turner@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1vendorFaq/edit",
       "permissions": [
         {
           "type": "domain",
-          "domain": "vardhanpumps.in",
+          "domain": "cometbikes.example",
           "role": "reader"
         }
       ]
     },
     {
       "id": "1dealerInstall",
-      "name": "VS-200 installation guide (dealer edition, contributed by Sai Agencies)",
+      "name": "CX-200 assembly guide (dealer edition, contributed by Quillbrook Cycles)",
       "mimeType": "application/vnd.google-apps.document",
       "modifiedTime": "2026-10-15T09:30:00.000Z",
       "owners": [
         {
-          "emailAddress": "asha.kulkarni@vardhanpumps.in"
+          "emailAddress": "sofia.reyes@cometbikes.example"
         }
       ],
       "webViewLink": "https://docs.google.com/document/d/1dealerInstall/edit",
       "permissions": [
         {
           "type": "domain",
-          "domain": "vardhanpumps.in",
+          "domain": "cometbikes.example",
           "role": "reader"
         }
       ]

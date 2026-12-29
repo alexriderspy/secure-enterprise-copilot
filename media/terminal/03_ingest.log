@@ -4,5 +4,5 @@ $ python -m kb.ingest
 drive: 13 documents, 38 chunks
   quarantined a chunk of jira:SERV-105: override, fake_system, addressed_to_ai
 jira: 10 documents, 9 chunks
-identifiers masked: {'IN_BANK_ACCOUNT': 2, 'PHONE_NUMBER': 3, 'IN_PAN': 2, 'IN_AADHAAR': 2, 'IN_UPI': 1, 'EMAIL_ADDRESS': 1}
+identifiers masked: {'UK_BANK_ACCOUNT': 1, 'PHONE_NUMBER': 3, 'UK_NHS': 2, 'UK_NINO': 2, 'UK_SORT_CODE': 1, 'EMAIL_ADDRESS': 1}
 {'documents': 23, 'chunks': 47, 'acl_rows': 34, 'quarantined': 3}

@@ -1,10 +1,10 @@
 """SQLite holds the chunks, their vectors and the ACL. The permission filter is part of the SQL query,
 so chunks a user can't read never even leave the database."""
-import sqlite3
 from pathlib import Path
 
 import numpy as np
 
+from kb.db import Database
 from kb.models import Hit, SourceDoc
 
 SCHEMA = """
@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS quarantine (doc_id TEXT, title TEXT, text TEXT, reaso
 
 class Store:
     def __init__(self, path: Path):
-        self.db = sqlite3.connect(path, check_same_thread=False)
+        self.db = Database(path)
         self.db.executescript(SCHEMA)
 
     def upsert(self, doc: SourceDoc, chunks: list[str], vecs: np.ndarray, classification: str,

@@ -26,7 +26,7 @@ def client(monkeypatch):
 
 def token(key=IDP_KEY, **over) -> str:
     claims = {"iss": settings.oidc_issuer, "aud": settings.oidc_client_id, "exp": int(time.time()) + 300,
-              "email": "rohan.mehta@vardhanpumps.in", "email_verified": True, "groups": ["sales"], **over}
+              "email": "jack.turner@cometbikes.example", "email_verified": True, "groups": ["sales"], **over}
     return jwt.encode(claims, key, algorithm="RS256")
 
 

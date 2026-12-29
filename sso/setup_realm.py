@@ -1,4 +1,4 @@
-"""Create the 'vardhan' realm in Keycloak: groups, users, and the kb-app OIDC client.
+"""Create the 'comet' realm in Keycloak: groups, users, and the kb-app OIDC client.
 Safe to run twice. Writes the client secret into secrets/oidc_client_secret (never printed),
 where docker compose hands it to the app as a Docker secret.
 
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 KC = f"http://localhost:{os.environ['KEYCLOAK_PORT']}"
 APP = os.environ["APP_URL"]
-REALM = "vardhan"
+REALM = "comet"
 SEED = json.loads((ROOT / "sso" / "demo_users.json").read_text())
 
 
@@ -58,7 +58,7 @@ def save_secret(api: httpx.Client) -> None:
 
 def main() -> None:
     api = admin()
-    create(api, "", {"realm": REALM, "enabled": True, "displayName": "Vardhan Pumps",
+    create(api, "", {"realm": REALM, "enabled": True, "displayName": "Comet Bikes",
                      "accessTokenLifespan": 1800}, f"realm {REALM}")
     for g in SEED["groups"]:
         create(api, f"/{REALM}/groups", {"name": g}, f"group {g}")

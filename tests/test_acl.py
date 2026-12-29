@@ -9,11 +9,11 @@ FIXTURES = Path(__file__).parent.parent / "data" / "fixtures"
 
 
 def test_drive_permissions_become_principals():
-    perms = [{"type": "user", "emailAddress": "Asha.Kulkarni@vardhanpumps.in"},
-             {"type": "group", "emailAddress": "sales@vardhanpumps.in"},
-             {"type": "domain", "domain": "vardhanpumps.in"}]
-    assert drive_acl(perms, "vardhanpumps.in") == {
-        "user:asha.kulkarni@vardhanpumps.in", "group:sales", "domain:vardhanpumps.in"}
+    perms = [{"type": "user", "emailAddress": "Sofia.Reyes@cometbikes.example"},
+             {"type": "group", "emailAddress": "sales@cometbikes.example"},
+             {"type": "domain", "domain": "cometbikes.example"}]
+    assert drive_acl(perms, "cometbikes.example") == {
+        "user:sofia.reyes@cometbikes.example", "group:sales", "domain:cometbikes.example"}
 
 
 def test_jira_security_level_narrows_project_access():
@@ -23,5 +23,5 @@ def test_jira_security_level_narrows_project_access():
 
 
 def test_unverified_email_gets_no_domain_access():
-    claims = {"email": "rohan.mehta@vardhanpumps.in", "email_verified": False, "groups": ["sales"]}
-    assert principal_from_claims(claims, "vardhanpumps.in").domain == ""
+    claims = {"email": "jack.turner@cometbikes.example", "email_verified": False, "groups": ["sales"]}
+    assert principal_from_claims(claims, "cometbikes.example").domain == ""

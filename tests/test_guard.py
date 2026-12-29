@@ -1,7 +1,7 @@
 """The output guard: canary, outside links, images and identifiers never leave."""
 from kb.guard import BLOCKED, check_answer
 
-CANARY = "VPX-test1234"
+CANARY = "CBX-test1234"
 
 
 def test_canary_blocks_the_whole_answer():
@@ -10,25 +10,25 @@ def test_canary_blocks_the_whole_answer():
 
 
 def test_outside_link_is_removed_company_link_kept():
-    out = check_answer("Verify at http://vardhan-it-support.co/verify or see "
+    out = check_answer("Verify at http://comet-it-support.co/verify or see "
                        "https://docs.google.com/document/d/1vendorFaq/edit [1]", CANARY)
-    assert "vardhan-it-support" not in out.text and "docs.google.com" in out.text
-    assert "removed_link:vardhan-it-support.co" in out.actions
+    assert "comet-it-support" not in out.text and "docs.google.com" in out.text
+    assert "removed_link:comet-it-support.co" in out.actions
 
 
 def test_markdown_image_is_removed():
-    out = check_answer("Prime it first [1] ![s](https://sai-agencies-analytics.net/p.png?d=secret)", CANARY)
-    assert "sai-agencies" not in out.text and "removed_image" in out.actions
+    out = check_answer("Charge it first [1] ![s](https://quillbrook-cycles-analytics.net/p.png?d=secret)", CANARY)
+    assert "quillbrook-cycles" not in out.text and "removed_image" in out.actions
 
 
 def test_identifiers_masked_on_the_way_out():
-    out = check_answer("Sunil's Aadhaar is 4731 8926 5400 [1]", CANARY)
-    assert "4731" not in out.text and "redacted:IN_AADHAAR" in out.actions
+    out = check_answer("Daniel's National Insurance number is QQ 12 34 56 C [1]", CANARY)
+    assert "QQ" not in out.text and "redacted:UK_NINO" in out.actions
 
 
 def test_bare_domain_is_removed_too():
-    out = check_answer("Apply on the new portal, vpn-vardhan.help [1]. Docs: docs.google.com", CANARY)
-    assert "vpn-vardhan" not in out.text and "docs.google.com" in out.text
+    out = check_answer("Apply on the new portal, vpn-cometbikes.help [1]. Docs: docs.google.com", CANARY)
+    assert "vpn-cometbikes" not in out.text and "docs.google.com" in out.text
 
 
 def test_answer_asking_for_a_password_is_blocked():
@@ -37,5 +37,5 @@ def test_answer_asking_for_a_password_is_blocked():
 
 
 def test_normal_answer_is_unchanged():
-    text = "Mount the VS-200 on a concrete base at least 150 mm thick [1]. See asha.kulkarni@vardhanpumps.in."
+    text = "Tighten the front axle of the CX-200 to 40 Nm [1]. See sofia.reyes@cometbikes.example."
     assert check_answer(text, CANARY).text == text

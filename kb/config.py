@@ -48,12 +48,12 @@ class Settings:
     llm_fallback_base_url: str = os.getenv("LLM_FALLBACK_BASE_URL", "http://localhost:11434/v1")
     llm_fallback_model: str = os.getenv("LLM_FALLBACK_MODEL", "qwen2.5:7b")
     llm_timeout_s: float = float(os.getenv("LLM_TIMEOUT_S", "60"))
-    oidc_issuer: str = os.getenv("OIDC_ISSUER", "http://localhost:8080/realms/vardhan")
+    oidc_issuer: str = os.getenv("OIDC_ISSUER", "http://localhost:8080/realms/comet")
     oidc_discovery_url: str = os.getenv("OIDC_DISCOVERY_URL", "")  # inside Docker: the internal address
     oidc_client_id: str = os.getenv("OIDC_CLIENT_ID", "kb-app")
     oidc_client_secret: Secret = secret("OIDC_CLIENT_SECRET")
     app_url: str = os.getenv("APP_URL", "http://localhost:8000")
-    company_domain: str = os.getenv("COMPANY_DOMAIN", "vardhanpumps.in")
+    company_domain: str = os.getenv("COMPANY_DOMAIN", "cometbikes.example")
     audit_group: str = os.getenv("AUDIT_GROUP", "security-admins")
     rate_per_minute: int = int(os.getenv("RATE_PER_MINUTE", "10"))
 

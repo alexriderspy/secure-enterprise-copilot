@@ -1,6 +1,6 @@
 """Ask from the terminal as a given user, to test permissions without a browser.
 
-python -m kb.ask --email asha.kulkarni@vardhanpumps.in --groups engineering "question"
+python -m kb.ask --email sofia.reyes@cometbikes.example --groups engineering "question"
 """
 import argparse
 

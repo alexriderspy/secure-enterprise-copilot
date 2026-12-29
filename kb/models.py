@@ -11,7 +11,7 @@ class SourceDoc:
     url: str
     updated: str
     text: str
-    acl: set[str]       # principals, e.g. {"group:sales", "user:asha@vardhanpumps.in"}
+    acl: set[str]       # principals, e.g. {"group:sales", "user:sofia@cometbikes.example"}
 
 
 @dataclass(frozen=True)

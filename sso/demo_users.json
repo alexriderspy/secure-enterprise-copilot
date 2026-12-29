@@ -2,10 +2,10 @@
   "_note": "Demo accounts for the local Keycloak only. Never reuse these anywhere.",
   "groups": ["engineering", "sales", "hr", "leadership", "security-admins"],
   "users": [
-    {"username": "asha", "first": "Asha", "last": "Kulkarni", "email": "asha.kulkarni@vardhanpumps.in", "groups": ["engineering"], "password": "asha-demo-7341"},
-    {"username": "rohan", "first": "Rohan", "last": "Mehta", "email": "rohan.mehta@vardhanpumps.in", "groups": ["sales"], "password": "rohan-demo-2958"},
-    {"username": "meera", "first": "Meera", "last": "Iyer", "email": "meera.iyer@vardhanpumps.in", "groups": ["hr"], "password": "meera-demo-6612"},
-    {"username": "vikram", "first": "Vikram", "last": "Vardhan", "email": "vikram.vardhan@vardhanpumps.in", "groups": ["leadership"], "password": "vikram-demo-4087"},
-    {"username": "priya", "first": "Priya", "last": "Nair", "email": "priya.nair@vardhanpumps.in", "groups": ["security-admins"], "password": "priya-demo-5523"}
+    {"username": "sofia", "first": "Sofia", "last": "Reyes", "email": "sofia.reyes@cometbikes.example", "groups": ["engineering"], "password": "sofia-demo-7341"},
+    {"username": "jack", "first": "Jack", "last": "Turner", "email": "jack.turner@cometbikes.example", "groups": ["sales"], "password": "jack-demo-2958"},
+    {"username": "grace", "first": "Grace", "last": "Miller", "email": "grace.miller@cometbikes.example", "groups": ["hr"], "password": "grace-demo-6612"},
+    {"username": "victor", "first": "Victor", "last": "Hale", "email": "victor.hale@cometbikes.example", "groups": ["leadership"], "password": "victor-demo-4087"},
+    {"username": "emma", "first": "Emma", "last": "Clarke", "email": "emma.clarke@cometbikes.example", "groups": ["security-admins"], "password": "emma-demo-5523"}
   ]
 }

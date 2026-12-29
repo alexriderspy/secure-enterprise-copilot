@@ -65,7 +65,7 @@ class OIDC:
 def principal_from_claims(claims: dict, company_domain: str) -> Principal:
     email = claims["email"].lower()
     domain = email.split("@")[1]
-    # only a verified company email counts for "shared with everyone at vardhanpumps.in"
+    # only a verified company email counts for "shared with everyone at cometbikes.example"
     in_company = claims.get("email_verified") is True and domain == company_domain
     return Principal(email=email, groups=frozenset(claims.get("groups", [])),
                      domain=domain if in_company else "")

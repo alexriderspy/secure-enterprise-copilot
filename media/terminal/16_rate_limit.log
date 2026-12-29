@@ -1,13 +1,13 @@
 $ python demo/rate_limit.py
-request  1: HTTP 200
-request  2: HTTP 200
-request  3: HTTP 200
-request  4: HTTP 429  Retry-After 6s
-request  5: HTTP 200
+request  1: HTTP 500
+request  2: HTTP 500
+request  3: HTTP 500
+request  4: HTTP 200
+request  5: HTTP 500
 request  6: HTTP 200
-request  7: HTTP 429  Retry-After 6s
+request  7: HTTP 200
 request  8: HTTP 200
-request  9: HTTP 200
+request  9: HTTP 500
 request 10: HTTP 200
-request 11: HTTP 200
-request 12: HTTP 200
+request 11: HTTP 429  Retry-After 6s
+request 12: HTTP 429  Retry-After 6s

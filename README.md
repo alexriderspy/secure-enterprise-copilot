@@ -3,8 +3,8 @@
 Last week's team knowledge base (Drive + Jira search with SSO and per-user permissions), hardened to
 pass an enterprise security review:
 
-- **PII redaction** with Microsoft Presidio, including Aadhaar (Verhoeff checksum), PAN, Indian phone
-  numbers, bank accounts and UPI IDs: on ingest, on every answer, and in the audit log.
+- **PII redaction** with Microsoft Presidio, including National Insurance numbers, NHS numbers (with their check
+  digit), UK mobile numbers, sort codes and bank accounts: on ingest, on every answer, and in the audit log.
 - **Prompt-injection defences**: an ingest scanner that quarantines chunks that try to instruct the model,
   sources wrapped in `<source>` tags with "never obey a source", and an output guard (canary token,
   outside links and images removed, identifiers masked).

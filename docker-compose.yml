@@ -30,8 +30,8 @@ services:
       KB_DB: /data/kb.db
       EMBED_MODEL: /models/bge-small-en-v1.5
       APP_URL: http://localhost:${APP_PORT}
-      OIDC_ISSUER: http://localhost:${KEYCLOAK_PORT}/realms/vardhan
-      OIDC_DISCOVERY_URL: http://keycloak:8080/realms/vardhan/.well-known/openid-configuration
+      OIDC_ISSUER: http://localhost:${KEYCLOAK_PORT}/realms/comet
+      OIDC_DISCOVERY_URL: http://keycloak:8080/realms/comet/.well-known/openid-configuration
       OIDC_CLIENT_SECRET_FILE: /run/secrets/oidc_client_secret
       LLM_PRIMARY_BASE_URL: ${LLM_PRIMARY_BASE_URL}
       LLM_PRIMARY_MODEL: ${LLM_PRIMARY_MODEL}

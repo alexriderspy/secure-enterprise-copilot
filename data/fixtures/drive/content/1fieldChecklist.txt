@@ -1,3 +1,3 @@
-# Field Service Visit Checklist
+# Repair Visit Checklist
 
-Before leaving: carry the seal kit, both bearings and the vibration meter. On site: check voltage, prime the pump, never dry run it, record the bearing temperature after 15 minutes. Before leaving site: get the customer's signature on the job card and upload a photo of the nameplate.
+Before leaving: pack a connector kit, both hub bearings, brake pads and the torque wrench. On site: read the error codes, check the battery voltage under load, then do a test ride with a loaded box. Before leaving the customer: get a signature on the job sheet and upload a photo of the frame number.

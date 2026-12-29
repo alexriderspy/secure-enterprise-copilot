@@ -1,16 +1,16 @@
 """Append-only audit log: who asked what, what they got, and what they were denied."""
 import json
-import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
+from kb.db import Database
 from kb.models import Principal
 from kb.pii import redact
 
 
 class AuditLog:
     def __init__(self, path: Path):
-        self.db = sqlite3.connect(path, check_same_thread=False)
+        self.db = Database(path)
         self.db.execute("""CREATE TABLE IF NOT EXISTS audit (id INTEGER PRIMARY KEY, ts TEXT, user TEXT,
                            groups TEXT, question TEXT, retrieved TEXT, denied TEXT, cited TEXT, ms INTEGER,
                            provider TEXT, notes TEXT)""")
@@ -21,7 +21,7 @@ class AuditLog:
 
     def log(self, user: Principal, question: str, retrieved: list[str], denied: list[str],
             cited: list[str], ms: int, provider: str = "", notes: list[str] = ()) -> None:
-        question, _ = redact(question)  # the audit log must not become a store of Aadhaar numbers
+        question, _ = redact(question)  # the audit log must not become a store of ID numbers
         with self.db:
             self.db.execute("INSERT INTO audit (ts, user, groups, question, retrieved, denied, cited, ms, "
                             "provider, notes) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",

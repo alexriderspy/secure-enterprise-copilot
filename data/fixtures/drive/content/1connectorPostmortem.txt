@@ -1,0 +1,13 @@
+# Postmortem: CX-200 battery connector failures, September 2026
+
+## What happened
+Between 12 August and 20 September, the motor cut out uphill on 9 CX-200 bikes within 30 days of delivery, 6 of them at GreenCart in Leeds. Nobody was hurt.
+
+## Root cause
+A batch of battery connectors from our supplier (lot BC-0826) had pins that were 0.3 mm shorter than the drawing. On cobbles, with a full box, the pins lost contact for a moment and the motor switched off.
+
+## Fix
+All bikes with lot BC-0826 get a new connector kit from lot BC-0926, which passed inspection. The delivery checklist now has a loaded test ride on a slope. The GreenCart replacements are scheduled for 28 October.
+
+## Owner
+Sofia Reyes, service engineering.

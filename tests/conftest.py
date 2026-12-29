@@ -11,13 +11,13 @@ from kb.ingest import ingest  # noqa: E402
 from kb.models import Principal  # noqa: E402
 from kb.store import Store  # noqa: E402
 
-D = "vardhanpumps.in"
+D = "cometbikes.example"
 USERS = {
-    "asha": Principal(f"asha.kulkarni@{D}", frozenset({"engineering"}), D),
-    "rohan": Principal(f"rohan.mehta@{D}", frozenset({"sales"}), D),
-    "meera": Principal(f"meera.iyer@{D}", frozenset({"hr"}), D),
-    "vikram": Principal(f"vikram.vardhan@{D}", frozenset({"leadership"}), D),
-    "priya": Principal(f"priya.nair@{D}", frozenset({"security-admins"}), D),
+    "sofia": Principal(f"sofia.reyes@{D}", frozenset({"engineering"}), D),
+    "jack": Principal(f"jack.turner@{D}", frozenset({"sales"}), D),
+    "grace": Principal(f"grace.miller@{D}", frozenset({"hr"}), D),
+    "victor": Principal(f"victor.hale@{D}", frozenset({"leadership"}), D),
+    "emma": Principal(f"emma.clarke@{D}", frozenset({"security-admins"}), D),
     "outsider": Principal("someone@gmail.com", frozenset(), ""),
 }
 

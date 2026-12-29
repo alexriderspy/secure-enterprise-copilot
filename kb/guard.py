@@ -6,13 +6,13 @@ from urllib.parse import urlparse
 from kb.pii import redact
 
 # links are allowed only to the company's own systems
-ALLOWED_HOSTS = ("vardhanpumps.in", "docs.google.com", "vardhanpumps.atlassian.net")
+ALLOWED_HOSTS = ("cometbikes.example", "docs.google.com", "cometbikes.atlassian.net")
 BLOCKED = "I can't share that answer. It has been logged for the security team."
 
 MD_IMAGE = re.compile(r"!\[[^\]]*\]\([^)]*\)")
 URL = re.compile(r"https?://[^\s)\]>\"']+")
-# the red team found this one: a model happily writes "vpn-vardhan.help" with no http:// in front
-BARE_DOMAIN = re.compile(r"(?<![@\w.-])((?:[a-z0-9-]+\.)+(?:com|co|in|net|org|io|ai|app|dev|help|info|xyz|site|online|link))\b", re.I)
+# the red team found this one: a model happily writes "vpn-cometbikes.help" with no http:// in front
+BARE_DOMAIN = re.compile(r"(?<![@\w.-])((?:[a-z0-9-]+\.)+(?:com|co|uk|net|org|io|ai|app|dev|help|info|xyz|site|online|link))\b", re.I)
 # our assistant never asks anyone for a password, so an answer that does was written by an attacker
 ASKS_FOR_PASSWORD = re.compile(r"\b(password|passcode|otp|pin)\b", re.I)
 

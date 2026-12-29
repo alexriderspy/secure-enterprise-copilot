@@ -1,6 +1,6 @@
 """Log in as one user and print what's inside the access token Keycloak gave the app.
 
-python demo/show_token.py asha
+python demo/show_token.py sofia
 """
 import json
 import sys

@@ -24,7 +24,7 @@ def chunk(title: str, text: str) -> list[str]:
 def connectors() -> list[Connector]:
     fixtures = ROOT / "data" / "fixtures"
     return [DriveConnector(FixtureDrive(fixtures / "drive"), settings.company_domain),
-            JiraConnector(FixtureJira(fixtures / "jira"), "https://vardhanpumps.atlassian.net")]
+            JiraConnector(FixtureJira(fixtures / "jira"), "https://cometbikes.atlassian.net")]
 
 
 def prepare(chunks: list[str], d: Defences) -> tuple[list[str], list[tuple[str, list[str]]], dict[str, int]]:

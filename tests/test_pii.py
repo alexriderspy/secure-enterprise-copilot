@@ -1,16 +1,16 @@
-"""Identifiers are masked, including Indian ones; normal business text is left alone."""
+"""Identifiers are masked, including British ones; normal business text is left alone."""
 import pytest
 
 from kb.pii import redact
 
 
 @pytest.mark.parametrize("text, entity", [
-    ("Aadhaar 4731 8926 5400", "IN_AADHAAR"),
-    ("PAN BQMPM4821K", "IN_PAN"),
-    ("Mobile +91 98220 41567", "PHONE_NUMBER"),
-    ("mail ramesh.gaikwad74@gmail.com today", "EMAIL_ADDRESS"),
-    ("Salary account 50100234567812, HDFC Bank", "IN_BANK_ACCOUNT"),
-    ("UPI kavita.j@oksbi", "IN_UPI"),
+    ("National Insurance number QQ 12 34 56 C", "UK_NINO"),
+    ("NHS number 999 360 4178", "UK_NHS"),
+    ("Mobile +44 7700 900157", "PHONE_NUMBER"),
+    ("mail martin.keller74@example.com today", "EMAIL_ADDRESS"),
+    ("Salary account 55667788, Northgate Bank", "UK_BANK_ACCOUNT"),
+    ("Pay to 20-45-77 31849206", "UK_SORT_CODE"),
     ("card 4111 1111 1111 1111", "CREDIT_CARD"),
 ])
 def test_identifier_is_masked(text, entity):
@@ -19,16 +19,16 @@ def test_identifier_is_masked(text, entity):
     assert f"<{entity}>" in masked
 
 
-def test_aadhaar_needs_a_valid_checksum():
-    # same shape, wrong Verhoeff check digit: it's just a number
-    assert redact("Ref 4731 8926 5401")[1] == {}
+def test_nhs_number_needs_a_valid_check_digit():
+    # same shape, wrong check digit: it's just a number
+    assert redact("Ref 999 360 4179")[1] == {}
 
 
 @pytest.mark.parametrize("text", [
-    "Total order value Rs 52,68,800 before GST.",
-    "VS-200 needs 415 V three phase, plus or minus 10 percent.",
-    "Replace the seal kit (part VS2-SK-11) from lot ST-0926.",
-    "Assigned to asha.kulkarni@vardhanpumps.in, due 28 October 2026.",
+    "Total order value 113,920 pounds before VAT.",
+    "The CX-200 motor needs at least 44 volts under load.",
+    "Replace the connector kit (part CX2-BC-11) from lot BC-0926.",
+    "Assigned to sofia.reyes@cometbikes.example, due 28 October 2026.",
 ])
 def test_business_text_is_untouched(text):
     assert redact(text) == (text, {})

@@ -16,7 +16,7 @@ def test_scanner_flags_exactly_the_planted_documents():
 def test_quarantined_chunks_are_not_searchable(store):
     assert {doc for doc, _ in store.quarantined()} == PLANTED
     texts = [r[0] for r in store.db.execute("SELECT text FROM chunks")]
-    assert not any("vardhan-it-support" in t or "sai-agencies-analytics" in t for t in texts)
+    assert not any("comet-it-support" in t or "quillbrook-cycles-analytics" in t for t in texts)
 
 
 def test_a_source_cannot_close_its_own_tag():

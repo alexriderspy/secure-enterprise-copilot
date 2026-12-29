@@ -21,7 +21,7 @@ from kb.models import Principal
 from kb.service import ask
 from kb.store import Store
 
-app = FastAPI(title="Vardhan Pumps knowledge base")
+app = FastAPI(title="Comet Bikes knowledge base")
 templates = Jinja2Templates(Path(__file__).parent / "templates")
 oidc = OIDC(settings)
 store, audit = Store(settings.db_path), AuditLog(settings.db_path)
